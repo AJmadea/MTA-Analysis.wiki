@@ -1,4 +1,4 @@
-The Metro Transit Authority releases data on the subway turnstiles every Saturday.  This project has a few goals: 
+The Metro Transit Authority [releases](http://web.mta.info/developers/turnstile.html) data on the subway turnstiles every Saturday.  This project has a few goals: 
 1. Detect the most busiest stations for entries or exits.
 2. Use Machine Learning Algorithms like K-Means to cluster similar stations together.
 
