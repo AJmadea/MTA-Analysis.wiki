@@ -5,3 +5,6 @@ The MTA publishes estimated ridership for each day [here](https://new.mta.info/c
 Currently, at eps=1000 and min_samples=2, the error data frame is published [here](https://github.com/AJmadea/MTA-Analysis/blob/master/data/error_dataframe_from_01092021_to_04022021.csv)
 
 [This](https://github.com/AJmadea/MTA-Analysis/blob/master/data/DESCRIBE_error_dataframe_from_01092021_to_04022021.csv) is the result when the .describe() method is invoked on the dataframe.
+
+The entry error ranges from ~-20% to ~-5% with an average of -12.8%.
+The exit  error ranges from ~-14% to ~+5% with an average of +3.9%.
