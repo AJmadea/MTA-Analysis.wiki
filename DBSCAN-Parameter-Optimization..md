@@ -1,0 +1,5 @@
+There are two parameters, eps and min_samples, that can be optimized.  There is a method in CSVFile called analyze_with_different_dbscan_params() that 
+ can iterate through different parameters of DBSCAN for a given dataset.  The analyzed data from DBSCAN is then written to a .csv file in data/dbscan_data_outputs/.  The method rides_over_time_dbscan() compiles the total rides per day for each DBSCAN file and writes it to a .csv file in the folder data/dbscan_over_time.  The method calculate_errors_for_all_dbscan() calculates the MSE, MAE, and R2 for entries, and exits for each day.  The MTA published data involves the LIRR, which might not be apart of the DBSCAN analyzed data.  The maximum value for R2 is ~0.77 with an eps of 1700 and min_samples of 3.  As eps and min_samples increase the R2 increased; however, when eps > 1400 the R2 doesn't seem to increase that much.``
+
+There are methods in Validation that graphs the errors as a 3D line plot.
+![3D Line plot of eps, min_samples, and R2](https://github.com/AJmadea/MTA-Analysis/blob/master/plotlyGraphs/dbscan%20results/r2%20exits%20sideview.png)
